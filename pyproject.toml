@@ -39,7 +39,7 @@ dev = [
 spans = [
   "gliner2[local]>=2.0.0",
   "protobuf>=4",
-  "transformers>=4.38,<5",
+  "transformers>=4.38,<6",
 ]
 
 [project.urls]
